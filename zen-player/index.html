@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Zen Player - All Format Video Player | 4K HD Media Player</title>
+
+<meta name="description" content="Zen Player is a powerful all format video player for Android supporting MKV, MP4, AVI, 4K playback, subtitle support, private folder, background play and playlist manager.">
+
+<meta name="keywords" content="video player all format, android video player, mkv player android, 4k video player, hd video player android">
+
+<link rel="icon" href="zen-Player-logo.jpg">
+
+<!-- Google SEO App Schema -->
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "MobileApplication",
+ "name": "Zen Player",
+ "operatingSystem": "Android",
+ "applicationCategory": "MultimediaApplication",
+ "offers": {
+ "@type": "Offer",
+ "price": "0",
+ "priceCurrency": "USD"
+ },
+ "downloadUrl": "https://play.google.com/store/apps/details?id=com.inder.zenplayer"
+}
+</script>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#f4f6f8;
+color:#333;
+line-height:1.6;
+}
+
+/* NAVBAR */
+
+nav{
+background:#111;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 30px;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+height:40px;
+border-radius:8px;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* HERO */
+
+header{
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+text-align:center;
+padding:80px 20px;
+}
+
+header h1{
+font-size:50px;
+margin-bottom:10px;
+}
+
+header p{
+font-size:20px;
+opacity:0.9;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:16px 34px;
+background:#00c853;
+color:white;
+font-weight:bold;
+border-radius:8px;
+text-decoration:none;
+font-size:18px;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+background:#00a844;
+}
+
+/* SECTIONS */
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:60px 20px;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:40px;
+font-size:34px;
+}
+
+/* FEATURES */
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.feature{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* SCREENSHOTS SLIDER */
+
+.slider{
+display:flex;
+overflow-x:auto;
+gap:20px;
+scroll-behavior:smooth;
+}
+
+.slider img{
+height:420px;
+border-radius:12px;
+box-shadow:0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* DOWNLOAD SECTION */
+
+.download{
+text-align:center;
+background:#111;
+color:white;
+padding:80px 20px;
+}
+
+.download h2{
+font-size:36px;
+}
+
+/* FAQ */
+
+.faq{
+max-width:900px;
+margin:auto;
+}
+
+.faq-item{
+margin-bottom:20px;
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+
+footer{
+background:#000;
+color:#aaa;
+text-align:center;
+padding:30px;
+}
+
+.darkmode{
+position:fixed;
+top:20px;
+right:20px;
+background:#000;
+color:white;
+border:none;
+padding:10px 14px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.dark{
+background:#121212;
+color:#eee;
+}
+
+.dark .feature{
+background:#1e1e1e;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<button class="darkmode" onclick="toggleDark()">Dark</button>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">
+<img src="zen-Player-logo.jpg">
+<strong>Zen Player</strong>
+</div>
+
+<div>
+<a href="#features">Features</a>
+<a href="#screenshots">Screenshots</a>
+<a href="#faq">FAQ</a>
+<a href="https://websphare.github.io/Zen-Player/contact-us.html">Contact us</a>
+</div>
+
+</nav>
+
+
+<!-- HERO -->
+
+<header>
+
+<h1>Zen Player</h1>
+
+<p>Powerful All Format Video Player for Android</p>
+
+<a class="btn"
+href="https://play.google.com/store/apps/details?id=com.inder.zenplayer">
+Install from Google Play
+</a>
+
+</header>
+
+
+<!-- FEATURES -->
+
+<div class="container" id="features">
+
+<h2 class="section-title">Key Features</h2>
+
+<div class="features">
+
+<div class="feature"><h3>All Format Support</h3><p>Supports MKV, MP4, MOV, FLV, AVI, 3GP, RMVB and many more formats.</p></div>
+
+<div class="feature"><h3>4K Ultra HD</h3><p>Play HD and Ultra HD videos smoothly.</p></div>
+
+<div class="feature"><h3>Subtitle Support</h3><p>Download subtitles and customize subtitle styles.</p></div>
+
+<div class="feature"><h3>Private Folder</h3><p>Protect personal videos with secure private folder.</p></div>
+
+<div class="feature"><h3>Floating Video Player</h3><p>Watch videos in pop-up window while multitasking.</p></div>
+
+<div class="feature"><h3>Hardware Acceleration</h3><p>Optimized video decoding for smoother playback.</p></div>
+
+<div class="feature"><h3>Background Play</h3><p>Play videos while using other apps.</p></div>
+
+<div class="feature"><h3>Equalizer</h3><p>Advanced equalizer for better audio experience.</p></div>
+
+<div class="feature"><h3>Gesture Control</h3><p>Adjust brightness, volume and seek with gestures.</p></div>
+
+<div class="feature"><h3>Playlist Manager</h3><p>Create playlists for your favorite videos.</p></div>
+
+<div class="feature"><h3>Video Manager</h3><p>Scan and manage video files from device and SD card.</p></div>
+
+<div class="feature"><h3>WhatsApp Status Saver</h3><p>Save and manage WhatsApp status videos.</p></div>
+
+</div>
+
+</div>
+
+
+<!-- SCREENSHOTS -->
+
+<div class="container" id="screenshots">
+
+<h2 class="section-title">App Screenshots</h2>
+
+<div class="slider">
+
+<img src="zen-player-screenshot-1.jpg">
+<img src="zen-player-screenshot-2.jpg">
+<img src="zen-player-screenshot-3.jpg">
+<img src="zen-player-screenshot-4.jpg">
+<img src="zen-player-screenshot-5.jpg">
+<img src="zen-player-screenshot-p6.jpgg">
+<img src="zen-player-screenshot-p7.jpg">
+<img src="zen-player-screenshot-p8.jpg">
+<img src="zen-player-screenshot-p9.jpg">
+<img src="zen-player-screenshot-p10.jpg">
+<img src="zen-player-screenshot-p11.jpg">
+<img src="zen-player-screenshot-p12.jpg">
+
+</div>
+
+</div>
+
+
+<!-- DOWNLOAD -->
+
+<div class="download">
+
+<h2>Download Zen Player Now</h2>
+
+<p>Experience powerful HD video playback on Android.</p>
+
+<a class="btn"
+href="https://play.google.com/store/apps/details?id=com.inder.zenplayer">
+Get it on Google Play
+</a>
+
+</div>
+
+
+<!-- FAQ -->
+
+<div class="container" id="faq">
+
+<h2 class="section-title">Frequently Asked Questions</h2>
+
+<div class="faq">
+
+<div class="faq-item">
+<h3>Does Zen Player support all video formats?</h3>
+<p>Yes, Zen Player supports most popular video formats including MKV, MP4, AVI, FLV, MOV and more.</p>
+</div>
+
+<div class="faq-item">
+<h3>Can I play videos in background?</h3>
+<p>Yes, background playback allows you to listen to videos while using other apps.</p>
+</div>
+
+<div class="faq-item">
+<h3>Is Zen Player free?</h3>
+<p>Yes, Zen Player is free to download and use on Android devices.</p>
+</div>
+
+</div>
+
+</div>
+
+
+<!-- SUPPORT -->
+
+<div class="container">
+
+<h2 class="section-title">Support</h2>
+
+<p style="text-align:center;font-size:18px">
+For help or feedback contact us at
+</p>
+
+<p style="text-align:center;font-size:20px;font-weight:bold">
+websphareindia@gmail.com
+</p>
+ 
+</div>
+
+
+<footer>
+<p style="text-align:center">
+<a href="https://websphare.github.io/Zen-Player/privacy-policy.html">Privacy Policy</a>
+</p>
+
+ <p style="text-align:center">
+<a href="https://websphare.github.io/Zen-Player/contact-us.html">Contact Us</a>
+</p>
+
+ <p style="text-align:center">
+<a href="https://play.google.com/store/apps/dev?id=6698593571124327136">Other Apps</a>
+</p>
+<p>© 2026 Zen Player</p>
+
+</footer>
+
+<script>
+
+function toggleDark(){
+document.body.classList.toggle("dark");
+}
+
+</script>
+
+</body>
+</html>
